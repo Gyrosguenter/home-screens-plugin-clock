@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { formatDateLong, greetingFor, isoWeek, pad2 } from './clock-logic';
+import { formatDateLong, formatDateNoYear, greetingFor, isoWeek, pad2 } from './clock-logic';
 
 describe('greetingFor', () => {
   it('wechselt mit der Tageszeit', () => {
@@ -36,5 +36,11 @@ describe('pad2', () => {
   it('füllt auf zwei Stellen', () => {
     expect(pad2(7)).toBe('07');
     expect(pad2(24)).toBe('24');
+  });
+});
+
+describe('formatDateNoYear', () => {
+  it('lässt das Jahr weg', () => {
+    expect(formatDateNoYear(new Date(2026, 11, 25))).toBe('Freitag, 25. Dezember');
   });
 });

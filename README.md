@@ -1,6 +1,6 @@
 # Uhr mit Begrüßung · Clock with Greeting
 
-**[Deutsch](#deutsch) · [English](#english)** · Plugin für / for [Home Screens](https://github.com/home-screens/home-screens) · v0.1.0
+**[Deutsch](#deutsch) · [English](#english)** · Plugin für / for [Home Screens](https://github.com/home-screens/home-screens) · v0.2.0
 
 <p align="center"><img src="docs/screenshot.png" alt="Clock with Greeting" width="420"></p>
 
@@ -11,7 +11,7 @@ Eine **große, helle Uhrzeit** mit tageszeitabhängiger Begrüßung („Guten Mo
 ### Was kann das Plugin?
 
 - Begrüßung je nach Tageszeit
-- Datum ausgeschrieben („Samstag, 10. Oktober 2026“) und Kalenderwoche
+- Datum ausgeschrieben („Samstag, 10. Oktober“) und Kalenderwoche
 - Optional mit Sekunden
 - Skaliert automatisch mit der Fenstergröße
 
@@ -38,9 +38,10 @@ Eine **große, helle Uhrzeit** mit tageszeitabhängiger Begrüßung („Guten Mo
 | Einstellung | Bedeutung |
 |---|---|
 | Begrüßung zeigen | Zeile „Guten Morgen“ usw. über der Uhrzeit. |
-| Zusatztext | Zeile unter der Begrüßung, z. B. `Schön, dass du da bist!`. Leer = keine. |
+| Klassische Darstellung | Kleinere Anordnung wie in v0.1.0 (mit Jahr) statt der Uhrzeit, die die Kachel ausfüllt. |
+| Zusatztext | Text neben der Begrüßung, z. B. `Schön, dass du da bist!`. Leer = keine. |
 | Sekunden zeigen | Uhrzeit mit Sekunden. |
-| Kalenderwoche zeigen | KW unter dem Datum. |
+| Kalenderwoche zeigen | KW neben dem Datum. |
 
 ### Aktualisieren
 
@@ -93,9 +94,10 @@ A **large, light clock** with a time-of-day greeting ("Good morning" …), the f
 | Setting | Meaning |
 |---|---|
 | Show greeting | The "Good morning" line above the time. |
-| Subtitle | Line under the greeting, e.g. `Nice to have you here!`. Empty = none. |
+| Klassische Darstellung (classic layout) | Smaller v0.1.0 arrangement (with year) instead of the time filling the tile. |
+| Subtitle | Text next to the greeting, e.g. `Nice to have you here!`. Empty = none. |
 | Show seconds | Time with seconds. |
-| Show calendar week | Week number under the date. |
+| Show calendar week | Week number next to the date. |
 
 ### Updating
 
@@ -116,7 +118,7 @@ The module sends nothing to the internet.
 
 ## Technik / Technical notes
 
-- **ID / Manifest:** `clock-greeting` – Version 0.1.0, License MIT
+- **ID / Manifest:** `clock-greeting` – Version 0.2.0, License MIT
 - Bauen / Build: `npm install && npm run build && npm test`
 - Release-Archiv für die Installation / Release archive used for installation: `clock-greeting.tar.gz` (enthält / contains `clock-greeting/manifest.json` + `clock-greeting/dist/bundle.js`)
 - Teil eines privaten Heim-Projekts (Magic-Mirror-Ersatz); als eigenes öffentliches Repo geführt, damit die Installations-URL ohne Anmeldung erreichbar ist / Part of a private home project (Magic Mirror replacement); kept as its own public repo so the install URL works without login.

@@ -18,6 +18,11 @@ export function formatDateLong(date: Date): string {
   return `${WEEKDAYS[date.getDay()]}, ${date.getDate()}. ${MONTHS[date.getMonth()]} ${date.getFullYear()}`;
 }
 
+/** "Samstag, 10. Oktober" — kürzer, dafür aus der Ferne größer lesbar. */
+export function formatDateNoYear(date: Date): string {
+  return `${WEEKDAYS[date.getDay()]}, ${date.getDate()}. ${MONTHS[date.getMonth()]}`;
+}
+
 /** ISO-8601-Kalenderwoche (Woche beginnt Montag, Woche 1 enthält den
  *  ersten Donnerstag des Jahres). */
 export function isoWeek(date: Date): number {
